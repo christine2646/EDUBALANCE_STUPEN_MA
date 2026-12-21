@@ -1,0 +1,113 @@
+kecamatan,jenjang,origin_date,target_date,rasio_saat_ini,prediksi_delta,prediksi_rasio,jenjang_label,horizon_bulan,cluster_id,cluster_name
+ASEM ROWO,mi,2026-10-01,2027-04-01,17.42982456140351,-0.58977586,16.84004870109391,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BENOWO,mi,2026-10-01,2027-04-01,15.0,-0.19108608,14.808913916349411,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BUBUTAN,mi,2026-10-01,2027-04-01,9.9375,-0.12216119,9.81533881276846,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+BULAK,mi,2026-10-01,2027-04-01,17.753086419753085,-1.0433286,16.70975777690793,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+DUKUH PAKIS,mi,2026-10-01,2027-04-01,12.85,-0.19108608,12.65891391634941,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GAYUNGAN,mi,2026-10-01,2027-04-01,12.0,-0.36862013,11.631379872560501,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GUBENG,mi,2026-10-01,2027-04-01,15.288135593220339,-0.34039876,14.947736834570513,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+GUNUNG ANYAR,mi,2026-10-01,2027-04-01,12.863636363636363,-0.19108608,12.672550279985774,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+JAMBANGAN,mi,2026-10-01,2027-04-01,15.661764705882353,-1.0314094,14.630355323062224,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KARANG PILANG,mi,2026-10-01,2027-04-01,14.857142857142858,-0.19108608,14.666056773492269,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KENJERAN,mi,2026-10-01,2027-04-01,23.249190938511326,-0.840981,22.40820993188901,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+KREMBANGAN,mi,2026-10-01,2027-04-01,26.22222222222222,-0.14758205,26.074640168084038,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+LAKARSANTRI,mi,2026-10-01,2027-04-01,17.519607843137255,-0.19108608,17.328521759486666,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PABEAN CANTIAN,mi,2026-10-01,2027-04-01,19.0,-0.30345592,18.69654408097267,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PAKAL,mi,2026-10-01,2027-04-01,12.847058823529412,-0.2542286,12.592830231610467,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+RUNGKUT,mi,2026-10-01,2027-04-01,13.975206611570249,-0.24415652,13.731050087031255,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SAMBIKEREP,mi,2026-10-01,2027-04-01,15.576470588235294,-0.19108608,15.385384504584705,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SEMAMPIR,mi,2026-10-01,2027-04-01,15.110429447852761,-0.23125403,14.879175421559006,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SIMOKERTO,mi,2026-10-01,2027-04-01,13.483870967741936,-0.2171846,13.266686364527672,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOLILO,mi,2026-10-01,2027-04-01,8.1,-0.6871112,7.4128888010978695,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOMANUNGGAL,mi,2026-10-01,2027-04-01,16.866666666666667,-0.19108608,16.675580583016078,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TAMBAKSARI,mi,2026-10-01,2027-04-01,12.885245901639344,-0.2171846,12.66806129842508,MI,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+TANDES,mi,2026-10-01,2027-04-01,13.549618320610687,-0.20468004,13.34493828013198,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TEGALSARI,mi,2026-10-01,2027-04-01,8.352941176470589,-0.12216119,8.230779989239048,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TENGGILIS MEJOYO,mi,2026-10-01,2027-04-01,6.181818181818182,-0.25240245,5.929415727203542,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WIYUNG,mi,2026-10-01,2027-04-01,18.071428571428573,-0.42998073,17.6414478463786,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOCOLO,mi,2026-10-01,2027-04-01,12.97872340425532,-0.2051555,12.77356789752524,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOKROMO,mi,2026-10-01,2027-04-01,12.492753623188406,-0.2522072,12.240546433390051,MI,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+ASEM ROWO,mts,2026-10-01,2027-04-01,8.208333333333334,-1.0560284,7.152304967244467,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BENOWO,mts,2026-10-01,2027-04-01,13.904761904761905,-0.23287079,13.67189111737978,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BULAK,mts,2026-10-01,2027-04-01,13.695652173913043,-0.12216119,13.573490986681502,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+DUKUH PAKIS,mts,2026-10-01,2027-04-01,7.2727272727272725,-0.2542286,7.018498680808327,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GAYUNGAN,mts,2026-10-01,2027-04-01,11.380952380952381,-0.22630394,11.154648445901417,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GUNUNG ANYAR,mts,2026-10-01,2027-04-01,9.636363636363637,0.25418296,9.890546600927006,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+JAMBANGAN,mts,2026-10-01,2027-04-01,5.769230769230769,0.5290129,6.298243687703059,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KENJERAN,mts,2026-10-01,2027-04-01,11.06578947368421,-0.25240245,10.813387019069571,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+KREMBANGAN,mts,2026-10-01,2027-04-01,14.236842105263158,-0.12372606,14.113116042786523,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+LAKARSANTRI,mts,2026-10-01,2027-04-01,18.36764705882353,-0.31430024,18.053346819737378,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PAKAL,mts,2026-10-01,2027-04-01,6.575,-0.12216119,6.4528388127684595,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+RUNGKUT,mts,2026-10-01,2027-04-01,19.76086956521739,-0.846642,18.91422754785289,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SAMBIKEREP,mts,2026-10-01,2027-04-01,9.085106382978724,-0.12216119,8.962945195747183,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SAWAHAN,mts,2026-10-01,2027-04-01,6.777777777777778,-0.2542286,6.523549185858832,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SEMAMPIR,mts,2026-10-01,2027-04-01,12.957894736842105,-0.23125403,12.72664071054835,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SIMOKERTO,mts,2026-10-01,2027-04-01,4.947368421052632,0.25418296,5.201551385616002,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOLILO,mts,2026-10-01,2027-04-01,17.033898305084747,-0.33052194,16.70337636389975,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOMANUNGGAL,mts,2026-10-01,2027-04-01,6.5,-0.7068314,5.793168604373932,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TAMBAKSARI,mts,2026-10-01,2027-04-01,8.88888888888889,0.25418296,9.143071853452259,MTs,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+TANDES,mts,2026-10-01,2027-04-01,9.2,0.25418296,9.454182964563369,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOCOLO,mts,2026-10-01,2027-04-01,5.661764705882353,-0.24415652,5.417608181343359,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOKROMO,mts,2026-10-01,2027-04-01,13.25,0.25418296,13.50418296456337,MTs,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+ASEM ROWO,sd,2026-10-01,2027-04-01,21.855555555555554,-1.1467029,20.708852669927808,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BENOWO,sd,2026-10-01,2027-04-01,19.451063829787234,-0.22610867,19.224955159552554,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BUBUTAN,sd,2026-10-01,2027-04-01,19.21784776902887,-0.21874946,18.999098305470675,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+BULAK,sd,2026-10-01,2027-04-01,21.198952879581153,-0.2515295,20.94742336479157,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+DUKUH PAKIS,sd,2026-10-01,2027-04-01,17.926739926739927,-0.23970263,17.68703729967713,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GAYUNGAN,sd,2026-10-01,2027-04-01,14.195876288659793,-0.2051555,13.990720781929713,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GENTENG,sd,2026-10-01,2027-04-01,19.26615969581749,-0.44228575,18.823873949481506,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GUBENG,sd,2026-10-01,2027-04-01,21.358024691358025,-0.35574752,21.00227717043441,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+GUNUNG ANYAR,sd,2026-10-01,2027-04-01,17.967441860465115,-0.20468004,17.76276181998641,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+JAMBANGAN,sd,2026-10-01,2027-04-01,20.637795275590552,-1.5730842,19.064711040399207,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KARANG PILANG,sd,2026-10-01,2027-04-01,18.81578947368421,-0.22610867,18.58968080344953,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KENJERAN,sd,2026-10-01,2027-04-01,24.71501272264631,-0.33972108,24.37529163900526,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+KREMBANGAN,sd,2026-10-01,2027-04-01,19.608695652173914,-0.23970263,19.368993025111116,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+LAKARSANTRI,sd,2026-10-01,2027-04-01,16.39268292682927,-0.2051555,16.18752742009919,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+MULYOREJO,sd,2026-10-01,2027-04-01,17.582329317269075,-0.22610867,17.356220647034394,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PABEAN CANTIAN,sd,2026-10-01,2027-04-01,17.428571428571427,-0.23125403,17.197317402277672,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PAKAL,sd,2026-10-01,2027-04-01,19.546666666666667,-0.31430024,19.232366427580516,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+RUNGKUT,sd,2026-10-01,2027-04-01,19.471014492753625,-0.31430024,19.156714253667474,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SAMBIKEREP,sd,2026-10-01,2027-04-01,17.663194444444443,-0.22610867,17.437085774209763,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SAWAHAN,sd,2026-10-01,2027-04-01,20.2327868852459,-0.2515295,19.98125737045632,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SEMAMPIR,sd,2026-10-01,2027-04-01,20.439316239316238,-0.33972108,20.099595155675186,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SIMOKERTO,sd,2026-10-01,2027-04-01,20.09881422924901,-0.33972108,19.75909314560796,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOLILO,sd,2026-10-01,2027-04-01,18.723021582733814,-0.22610867,18.496912912499134,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOMANUNGGAL,sd,2026-10-01,2027-04-01,18.2882096069869,-0.2051555,18.08305410025682,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TAMBAKSARI,sd,2026-10-01,2027-04-01,21.953321364452425,-0.2515295,21.701791849662843,SD,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+TANDES,sd,2026-10-01,2027-04-01,19.88607594936709,-0.2515295,19.63454643457751,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TEGALSARI,sd,2026-10-01,2027-04-01,17.61904761904762,-1.3232762,16.2957714569001,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TENGGILIS MEJOYO,sd,2026-10-01,2027-04-01,18.03846153846154,-0.21874946,17.819712074903343,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WIYUNG,sd,2026-10-01,2027-04-01,17.86080586080586,-0.22610867,17.63469719057118,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOCOLO,sd,2026-10-01,2027-04-01,18.756666666666668,-0.22610867,18.530557996431988,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOKROMO,sd,2026-10-01,2027-04-01,17.69918699186992,-0.22610867,17.47307832163524,SD,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+ASEM ROWO,smp,2026-10-01,2027-04-01,20.15625,-2.1642718,17.99197816848755,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BENOWO,smp,2026-10-01,2027-04-01,18.54385964912281,-0.42998073,18.113878924072836,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+BUBUTAN,smp,2026-10-01,2027-04-01,15.245454545454546,-1.9844412,13.261013384298845,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+BULAK,smp,2026-10-01,2027-04-01,19.78723404255319,-1.2150917,18.572142337230925,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+DUKUH PAKIS,smp,2026-10-01,2027-04-01,14.977272727272727,-0.31430024,14.662972488186576,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GAYUNGAN,smp,2026-10-01,2027-04-01,17.42718446601942,-1.1412941,16.28589034427717,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GENTENG,smp,2026-10-01,2027-04-01,17.782101167315176,-1.4364908,16.345610393160513,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+GUBENG,smp,2026-10-01,2027-04-01,16.652014652014653,-0.88840365,15.763610997916143,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+GUNUNG ANYAR,smp,2026-10-01,2027-04-01,13.771186440677965,-0.7976037,12.973582714290941,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+JAMBANGAN,smp,2026-10-01,2027-04-01,14.382775119617225,-0.31430024,14.068474880531074,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KARANG PILANG,smp,2026-10-01,2027-04-01,15.76608187134503,-0.31430024,15.451781632258879,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+KENJERAN,smp,2026-10-01,2027-04-01,21.275757575757577,-0.87206286,20.403694713838174,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+KREMBANGAN,smp,2026-10-01,2027-04-01,17.863492063492064,-0.8083356,17.055156461208586,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+LAKARSANTRI,smp,2026-10-01,2027-04-01,14.34375,-1.1084852,13.235264778137207,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+MULYOREJO,smp,2026-10-01,2027-04-01,15.249221183800623,-0.31430024,14.934920944714472,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PABEAN CANTIAN,smp,2026-10-01,2027-04-01,14.228915662650602,-0.22610867,14.002806992415922,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+PAKAL,smp,2026-10-01,2027-04-01,17.87769784172662,-0.31430024,17.563397602640467,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+RUNGKUT,smp,2026-10-01,2027-04-01,18.43502824858757,-1.1084852,17.326543026724778,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SAMBIKEREP,smp,2026-10-01,2027-04-01,14.423529411764706,-2.0148437,12.408685709448422,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SAWAHAN,smp,2026-10-01,2027-04-01,17.893023255813954,-0.31430024,17.578723016727803,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SEMAMPIR,smp,2026-10-01,2027-04-01,14.782805429864254,-0.8083356,13.974469827580776,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+SIMOKERTO,smp,2026-10-01,2027-04-01,18.099290780141843,-1.7300318,16.369258932188046,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOLILO,smp,2026-10-01,2027-04-01,16.73780487804878,-0.78400975,15.953795123391036,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+SUKOMANUNGGAL,smp,2026-10-01,2027-04-01,17.226666666666667,-0.42998073,16.796685941616694,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TAMBAKSARI,smp,2026-10-01,2027-04-01,17.663265306122447,-0.78400975,16.879255551464702,SMP,6,1,Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun
+TANDES,smp,2026-10-01,2027-04-01,13.980582524271844,-0.31430024,13.666282285185693,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TEGALSARI,smp,2026-10-01,2027-04-01,14.705479452054794,-0.31430024,14.391179212968643,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+TENGGILIS MEJOYO,smp,2026-10-01,2027-04-01,16.427480916030536,-0.31430024,16.113180676944385,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WIYUNG,smp,2026-10-01,2027-04-01,13.652694610778443,-0.23287079,13.419823823396317,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOCOLO,smp,2026-10-01,2027-04-01,17.571428571428573,-1.3624996,16.208928976740157,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota
+WONOKROMO,smp,2026-10-01,2027-04-01,17.113756613756614,-0.78400975,16.32974685909887,SMP,6,0,Cluster 0: karakteristik mendekati rata-rata kota

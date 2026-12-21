@@ -1,0 +1,41 @@
+{
+  "catatan": "Cluster as-of dihitung dari data <= bulan asal uji pertama; centroid/scaler K-Means dilatih pada seluruh riwayat (keterbatasan).",
+  "metrik_pada_delta": {
+    "tanpa_cluster": {
+      "n_estimators": 94,
+      "val": {
+        "n": 672,
+        "MAE": 1.8039698488055074,
+        "RMSE": 3.2130264259518855,
+        "R2": 0.10016300844939074,
+        "sMAPE_pct": 148.84572081840724
+      },
+      "test": {
+        "n": 664,
+        "MAE": 0.7444673410684466,
+        "RMSE": 1.1085641488664055,
+        "R2": 0.6315682306957767,
+        "sMAPE_pct": 140.3341470503164
+      }
+    },
+    "dengan_cluster_asof": {
+      "n_estimators": 94,
+      "val": {
+        "n": 672,
+        "MAE": 1.8039698488055074,
+        "RMSE": 3.2130264259518855,
+        "R2": 0.10016300844939074,
+        "sMAPE_pct": 148.84572081840724
+      },
+      "test": {
+        "n": 664,
+        "MAE": 0.7444673410684466,
+        "RMSE": 1.1085641488664055,
+        "R2": 0.6315682306957767,
+        "sMAPE_pct": 140.3341470503164
+      }
+    }
+  },
+  "selisih_MAE_test(dengan-tanpa)": 0.0,
+  "selisih_MAE_val(dengan-tanpa)": 0.0
+}

@@ -1,0 +1,65 @@
+{
+  "signature": {
+    "files": {
+      "auto_00_tentang_edubalance.md": "f4039c3e64ea41d95bdebbb015ed1a0b59875c5aac1775a9f2e6256a39fb4256",
+      "auto_01_definisi_indikator.md": "5441e22bd38fad5172e8243c243233b9a6e45341f3548e66e380a292a7f3df71",
+      "auto_02_metadata_dataset.md": "41db2f8d33ddd4e8311b27df1c4fe708e4f3892b1182e9a7e3b673a17e2580a4",
+      "auto_03_metodologi_clustering.md": "fa07c5bec26daee67d84204ffb5ec3642a9f590efeeea33a44dbaf3d186d06cb",
+      "auto_04_metodologi_prediksi.md": "e2c6a823d87fac4257fbbdc143264acd956fe1b7b4417ba00cea108d46aa5ad7",
+      "auto_05_batasan_dan_penggunaan.md": "ae80b1b9067586f64e9dbb797635f45b86829a47ee6b75ed8b0b654b60e37509"
+    },
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "chunk_size": 900,
+    "chunk_overlap": 150
+  },
+  "config": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "chunk_size": 900,
+    "chunk_overlap": 150,
+    "top_k": 4,
+    "min_score": 0.3
+  },
+  "n_dokumen": 6,
+  "n_chunk": 9,
+  "dimensi_embedding": 384,
+  "faiss_digunakan": false,
+  "laporan_dokumen": [
+    {
+      "sumber": "auto_00_tentang_edubalance.md",
+      "status": "ok",
+      "n_chunk": 1,
+      "sha256": "f4039c3e64ea41d95bdebbb015ed1a0b59875c5aac1775a9f2e6256a39fb4256"
+    },
+    {
+      "sumber": "auto_01_definisi_indikator.md",
+      "status": "ok",
+      "n_chunk": 2,
+      "sha256": "5441e22bd38fad5172e8243c243233b9a6e45341f3548e66e380a292a7f3df71"
+    },
+    {
+      "sumber": "auto_02_metadata_dataset.md",
+      "status": "ok",
+      "n_chunk": 1,
+      "sha256": "41db2f8d33ddd4e8311b27df1c4fe708e4f3892b1182e9a7e3b673a17e2580a4"
+    },
+    {
+      "sumber": "auto_03_metodologi_clustering.md",
+      "status": "ok",
+      "n_chunk": 2,
+      "sha256": "fa07c5bec26daee67d84204ffb5ec3642a9f590efeeea33a44dbaf3d186d06cb"
+    },
+    {
+      "sumber": "auto_04_metodologi_prediksi.md",
+      "status": "ok",
+      "n_chunk": 2,
+      "sha256": "e2c6a823d87fac4257fbbdc143264acd956fe1b7b4417ba00cea108d46aa5ad7"
+    },
+    {
+      "sumber": "auto_05_batasan_dan_penggunaan.md",
+      "status": "ok",
+      "n_chunk": 1,
+      "sha256": "ae80b1b9067586f64e9dbb797635f45b86829a47ee6b75ed8b0b654b60e37509"
+    }
+  ],
+  "status": "dibangun"
+}

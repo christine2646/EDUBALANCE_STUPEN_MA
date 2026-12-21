@@ -1,0 +1,125 @@
+{
+  "dibuat_pada": "2026-12-21T14:37:49",
+  "algoritma": "KMeans",
+  "n_clusters": 2,
+  "k_dipilih_otomatis": 2,
+  "k_ditimpa_manual": false,
+  "random_state": 42,
+  "n_init_final": 100,
+  "selected_features": [
+    "mi_sekolah",
+    "total_murid",
+    "rasio_sd",
+    "murid_per_guru",
+    "prop_murid_sd",
+    "prop_murid_smp",
+    "rasio_rata2_antarjenjang",
+    "rasio_cv_antarjenjang",
+    "rasio_hist_cv",
+    "pertumbuhan_murid_pct"
+  ],
+  "log_columns": [
+    "mi_sekolah"
+  ],
+  "clip_iqr_multiplier": 3.0,
+  "window_months": 12,
+  "window_start": "2025-11-01",
+  "as_of": "2026-10-01",
+  "min_murid_ratio": 30,
+  "min_history_months_for_growth": 24,
+  "n_kecamatan": 31,
+  "n_bulan_riwayat": 58,
+  "sumber_data": "new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+  "ukuran_cluster": {
+    "0": 22,
+    "1": 9
+  },
+  "nama_cluster": {
+    "0": "Cluster 0: karakteristik mendekati rata-rata kota",
+    "1": "Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun"
+  },
+  "dasar_penamaan": {
+    "0": [],
+    "1": [
+      {
+        "indikator": "murid_per_guru",
+        "z_rata2_cluster": 1.006574409659323,
+        "deskriptor": "rasio murid-guru relatif tinggi"
+      },
+      {
+        "indikator": "rasio_trend_per_tahun",
+        "z_rata2_cluster": -0.8163332167670841,
+        "deskriptor": "rasio cenderung turun"
+      }
+    ]
+  },
+  "metode_penamaan": "z-score rata-rata cluster pada indikator deskriptor; ambang |z| >= 0.50",
+  "evaluasi_model_final": {
+    "silhouette": 0.1801688946397018,
+    "davies_bouldin": 1.6376842080786171,
+    "calinski_harabasz": 8.043105718977516,
+    "inertia": 242.69023413429244,
+    "ARI_seed_mean": 0.5186801051023112,
+    "ARI_seed_min": -0.09530878859857482,
+    "ARI_resampling_mean": 0.7757267056471946,
+    "ARI_resampling_p5": 0.14645014945897158
+  },
+  "kriteria_pemilihan_k": "peringkat rata-rata silhouette, davies-bouldin, calinski-harabasz, ARI seed, ARI resampling; ukuran cluster >= 3",
+  "config": {
+    "random_state": 42,
+    "window_months": 12,
+    "min_murid_ratio": 30,
+    "min_history_months_for_growth": 24,
+    "skew_threshold_log": 1.0,
+    "clip_iqr_multiplier": 3.0,
+    "max_missing_share": 0.25,
+    "min_scaled_variance": 0.005,
+    "corr_threshold": 0.85,
+    "max_features": 10,
+    "priority_features": [
+      "murid_per_guru",
+      "total_murid",
+      "rasio_sd",
+      "rasio_smp",
+      "rasio_cv_antarjenjang",
+      "rasio_hist_cv",
+      "rasio_trend_per_tahun",
+      "murid_per_sekolah",
+      "ketimpangan_kapasitas_relatif",
+      "pertumbuhan_murid_pct",
+      "pertumbuhan_guru_pct",
+      "prop_murid_smp",
+      "prop_murid_sd",
+      "rasio_selisih_maks_min",
+      "rasio_hist_std",
+      "guru_per_sekolah",
+      "total_sekolah",
+      "total_guru",
+      "rasio_mi",
+      "rasio_mts",
+      "prop_murid_mi",
+      "prop_murid_mts",
+      "jumlah_jenjang_aktif"
+    ],
+    "k_min": 2,
+    "k_max": 7,
+    "min_cluster_size": 3,
+    "n_init_eval": 50,
+    "n_init_final": 100,
+    "n_seed_runs": 30,
+    "n_bootstrap": 200,
+    "bootstrap_fraction": 0.8,
+    "force_k": null,
+    "name_z_threshold": 0.5
+  },
+  "versi_library": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "tidak terpasang",
+    "joblib": "1.6.0"
+  },
+  "catatan": "Fitur 'kondisi saat ini' adalah rata-rata window_months bulan terakhir (<= as_of). Rasio dihitung ulang dari murid/guru."
+}

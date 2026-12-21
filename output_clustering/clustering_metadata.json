@@ -1,0 +1,368 @@
+{
+  "dibuat_pada": "2026-12-21T14:26:16",
+  "versi": {
+    "python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1"
+  },
+  "seed": 42,
+  "data": {
+    "berkas": "new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+    "md5": "5994695fc2869eb764995ee610dcdce7",
+    "n_baris": 1767,
+    "n_kecamatan": 31
+  },
+  "pembersihan": {
+    "rasio_dihitung_ulang": true,
+    "awal_data_valid": "2022-05-01T00:00:00",
+    "anomali_thr": 0.15,
+    "bulan_tidak_valid": {
+      "2022-01": "data membeku (awal 2022)",
+      "2022-02": "data membeku (awal 2022)",
+      "2022-03": "data membeku (awal 2022)",
+      "2022-04": "data membeku (awal 2022)",
+      "2022-06": "bulan anomali tahunan",
+      "2022-07": "anomali agregat: mts",
+      "2023-06": "bulan anomali tahunan",
+      "2024-06": "bulan anomali tahunan",
+      "2025-06": "bulan anomali tahunan",
+      "2026-06": "bulan anomali tahunan"
+    },
+    "bulan_valid_jumlah": 47,
+    "interpolasi": false
+  },
+  "jendela_clustering": {
+    "mulai": "2022-05-01T00:00:00",
+    "selesai": "2024-12-01T00:00:00",
+    "bulan_valid": 27
+  },
+  "fitur": {
+    "terpilih": [
+      "log_total_murid",
+      "rasio_gabungan",
+      "pct_murid_smp",
+      "rasio_std_jenjang",
+      "hist_rasio_cv",
+      "murid_per_sekolah_total",
+      "guru_per_sekolah_total",
+      "rasio_sd",
+      "rasio_smp",
+      "rasio_madrasah",
+      "pct_murid_mi",
+      "pct_murid_mts",
+      "growth_murid",
+      "growth_guru"
+    ],
+    "kelompok": {
+      "log_total_murid": "A_skala",
+      "rasio_gabungan": "B_kapasitas",
+      "pct_murid_smp": "C_distribusi",
+      "rasio_std_jenjang": "D_ketimpangan",
+      "hist_rasio_cv": "E_perkembangan",
+      "murid_per_sekolah_total": "B_kapasitas",
+      "guru_per_sekolah_total": "B_kapasitas",
+      "rasio_sd": "D_ketimpangan",
+      "rasio_smp": "D_ketimpangan",
+      "rasio_madrasah": "D_ketimpangan",
+      "pct_murid_mi": "C_distribusi",
+      "pct_murid_mts": "C_distribusi",
+      "growth_murid": "E_perkembangan",
+      "growth_guru": "E_perkembangan"
+    },
+    "dibuang": [
+      {
+        "fitur": "hist_rasio_slope",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "log_total_sekolah",
+        "alasan": "redundan: |r|=0.93 dengan log_total_murid"
+      },
+      {
+        "fitur": "log_total_guru",
+        "alasan": "redundan: |r|=0.96 dengan log_total_murid"
+      },
+      {
+        "fitur": "n_jenjang",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "punya_mts",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "punya_madrasah",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "punya_mi",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "hist_cv_rasio_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "hist_cv_rasio_smp",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "hist_rasio_std",
+        "alasan": "redundan: |r|=0.92 dengan hist_rasio_cv"
+      },
+      {
+        "fitur": "rasio_cv_jenjang",
+        "alasan": "redundan: |r|=0.92 dengan rasio_std_jenjang"
+      },
+      {
+        "fitur": "mps_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "gps_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "mps_smp",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "gps_smp",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "mps_madrasah",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "gps_madrasah",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "pct_murid_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "pct_sekolah_sd",
+        "alasan": "redundan: |r|=0.86 dengan pct_murid_mi"
+      },
+      {
+        "fitur": "pct_sekolah_smp",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "pct_sekolah_mi",
+        "alasan": "redundan: |r|=0.90 dengan pct_murid_mi"
+      },
+      {
+        "fitur": "pct_sekolah_mts",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "pct_guru_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "pct_guru_smp",
+        "alasan": "redundan: |r|=0.85 dengan pct_murid_smp"
+      },
+      {
+        "fitur": "pct_guru_mi",
+        "alasan": "redundan: |r|=0.94 dengan pct_murid_mi"
+      },
+      {
+        "fitur": "pct_guru_mts",
+        "alasan": "redundan: |r|=0.90 dengan pct_murid_mts"
+      },
+      {
+        "fitur": "log_sekolah_sd",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "log_sekolah_smp",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "log_sekolah_mi",
+        "alasan": "melebihi batas 14 fitur"
+      },
+      {
+        "fitur": "log_sekolah_mts",
+        "alasan": "melebihi batas 14 fitur"
+      }
+    ],
+    "profiling_saja": [
+      "rasio_mi",
+      "rasio_mts",
+      "mps_mi",
+      "mps_mts",
+      "gps_mi",
+      "gps_mts"
+    ],
+    "corr_threshold": 0.85,
+    "max_fitur": 14,
+    "min_share_ketersediaan": 0.5
+  },
+  "preprocessing": {
+    "imputer_median": {
+      "log_total_murid": 9.21984989067458,
+      "rasio_gabungan": 20.072344137874342,
+      "pct_murid_smp": 0.26661759920407363,
+      "rasio_std_jenjang": 4.151279884147274,
+      "hist_rasio_cv": 0.028612705293831545,
+      "murid_per_sekolah_total": 312.1349206349206,
+      "guru_per_sekolah_total": 14.423996913580247,
+      "rasio_sd": 21.826200460714116,
+      "rasio_smp": 19.75235228206781,
+      "rasio_madrasah": 16.571708912556502,
+      "pct_murid_mi": 0.09121846730497997,
+      "pct_murid_mts": 0.02125231169002246,
+      "growth_murid": -0.021732203452581887,
+      "growth_guru": -0.05271791650619855
+    },
+    "scaler_mean": {
+      "log_total_murid": 9.32396664566555,
+      "rasio_gabungan": 20.38400408445789,
+      "pct_murid_smp": 0.2875113062854787,
+      "rasio_std_jenjang": 4.496835788334788,
+      "hist_rasio_cv": 0.030267056767994505,
+      "murid_per_sekolah_total": 309.5889884162247,
+      "guru_per_sekolah_total": 15.309507568776764,
+      "rasio_sd": 21.745465097798476,
+      "rasio_smp": 20.55120272382731,
+      "rasio_madrasah": 16.31702863404713,
+      "pct_murid_mi": 0.09790160218550488,
+      "pct_murid_mts": 0.02533058608111239,
+      "growth_murid": -0.0206008545324947,
+      "growth_guru": -0.04990822514847707
+    },
+    "scaler_scale": {
+      "log_total_murid": 0.4064690233713317,
+      "rasio_gabungan": 2.1850966776474556,
+      "pct_murid_smp": 0.06810465729804938,
+      "rasio_std_jenjang": 2.074400735014467,
+      "hist_rasio_cv": 0.009347526773491743,
+      "murid_per_sekolah_total": 49.73481404918715,
+      "guru_per_sekolah_total": 2.6217303288820677,
+      "rasio_sd": 2.5418638993840723,
+      "rasio_smp": 4.439429249296625,
+      "rasio_madrasah": 4.8439376569455685,
+      "pct_murid_mi": 0.08604828488586676,
+      "pct_murid_mts": 0.02570469749582103,
+      "growth_murid": 0.012894608522637204,
+      "growth_guru": 0.026028917146394867
+    }
+  },
+  "model_terpilih": {
+    "algoritma": "K-Means",
+    "varian": "-",
+    "k": 2,
+    "config_id": "K-Means|-|k=2",
+    "raw_to_final": {
+      "1": 0,
+      "0": 1
+    },
+    "cluster_names": {
+      "0": "C0: mendekati rata-rata kota pada semua fitur",
+      "1": "C1: porsi murid MTs besar, porsi murid MI besar"
+    },
+    "catatan_inferensi": "predict() bawaan estimator.",
+    "metrik": {
+      "silhouette": 0.15658852663428904,
+      "davies_bouldin": 1.9068226327661955,
+      "calinski_harabasz": 6.534662000066799,
+      "ari_mean": 0.6095445028311204,
+      "ari_std": 0.23442093382650744,
+      "ari_p10": 0.3348939944935959,
+      "balance": 0.9071657675730821,
+      "composite": 0.7987500000000001
+    },
+    "ukuran_cluster": {
+      "0": 21,
+      "1": 10
+    }
+  },
+  "verdict": {
+    "struktur": "TIDAK ada struktur cluster yang substansial",
+    "stabilitas": "CUKUP stabil",
+    "null_test": {
+      "silhouette_null_mean": 0.09496047409865667,
+      "silhouette_null_p95": 0.13222751027946988,
+      "p_empirical": 0.01990049751243781,
+      "n_null": 200
+    }
+  },
+  "pemilihan": {
+    "bobot": {
+      "silhouette": 0.25,
+      "davies_bouldin": 0.15,
+      "calinski_harabasz": 0.15,
+      "ari_mean": 0.3,
+      "balance": 0.15
+    },
+    "parsimony_tol": 0.02,
+    "min_cluster_size": 3,
+    "k_range": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "n_boot": 100,
+    "subsample_frac": 0.8,
+    "dipaksa": null
+  },
+  "uji_di_luar_jendela": {
+    "window": [
+      "2025-01-01",
+      "2026-10-01"
+    ],
+    "n_valid_months": 20,
+    "share_same_cluster": 0.7741935483870968,
+    "ari": 0.22981366459627328
+  },
+  "anggota": {
+    "C0: mendekati rata-rata kota pada semua fitur": [
+      "BUBUTAN",
+      "DUKUH PAKIS",
+      "GAYUNGAN",
+      "GENTENG",
+      "GUBENG",
+      "GUNUNG ANYAR",
+      "JAMBANGAN",
+      "KARANG PILANG",
+      "MULYOREJO",
+      "PABEAN CANTIAN",
+      "PAKAL",
+      "SAMBIKEREP",
+      "SAWAHAN",
+      "SUKOLILO",
+      "SUKOMANUNGGAL",
+      "TANDES",
+      "TEGALSARI",
+      "TENGGILIS MEJOYO",
+      "WIYUNG",
+      "WONOCOLO",
+      "WONOKROMO"
+    ],
+    "C1: porsi murid MTs besar, porsi murid MI besar": [
+      "ASEM ROWO",
+      "BENOWO",
+      "BULAK",
+      "KENJERAN",
+      "KREMBANGAN",
+      "LAKARSANTRI",
+      "RUNGKUT",
+      "SEMAMPIR",
+      "SIMOKERTO",
+      "TAMBAKSARI"
+    ]
+  },
+  "catatan": [
+    "Label cluster dari jendela latih (<= Desember 2024) agar aman dipakai sebagai fitur prediksi.",
+    "Dengan 31 kecamatan, cluster bersifat deskriptif dan sensitif terhadap pilihan fitur.",
+    "Bawa edubalance_utils.py bersama file .joblib saat deployment."
+  ]
+}

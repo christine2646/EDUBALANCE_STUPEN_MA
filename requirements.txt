@@ -1,0 +1,29 @@
+# EduBalance Surabaya - dependensi (tentukan versi persis dengan `pip freeze` setelah notebook berhasil Anda jalankan)
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+xgboost>=1.7
+shap>=0.44
+joblib>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+
+# Aplikasi
+streamlit>=1.40
+plotly>=5.18
+python-dotenv>=1.0
+
+# LLM (pasang yang dipakai; keduanya aman dipasang)
+openai>=1.30
+anthropic>=0.30
+
+# RAG
+sentence-transformers>=2.7
+faiss-cpu>=1.7.4
+pypdf>=4.0
+python-docx>=1.1
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.25

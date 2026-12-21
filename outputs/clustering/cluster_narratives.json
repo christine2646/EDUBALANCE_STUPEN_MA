@@ -1,0 +1,130 @@
+[
+  {
+    "cluster_id": 0,
+    "cluster_name": "Cluster 0: karakteristik mendekati rata-rata kota",
+    "anggota": [
+      "BUBUTAN",
+      "DUKUH PAKIS",
+      "GAYUNGAN",
+      "GENTENG",
+      "GUNUNG ANYAR",
+      "JAMBANGAN",
+      "KARANG PILANG",
+      "LAKARSANTRI",
+      "MULYOREJO",
+      "PABEAN CANTIAN",
+      "PAKAL",
+      "SAMBIKEREP",
+      "SAWAHAN",
+      "SIMOKERTO",
+      "SUKOLILO",
+      "SUKOMANUNGGAL",
+      "TANDES",
+      "TEGALSARI",
+      "TENGGILIS MEJOYO",
+      "WIYUNG",
+      "WONOCOLO",
+      "WONOKROMO"
+    ],
+    "lebih_tinggi_dari_rata2_kota": [
+      {
+        "fitur": "rasio_trend_per_tahun",
+        "z": 0.33
+      },
+      {
+        "fitur": "prop_murid_smp",
+        "z": 0.24
+      },
+      {
+        "fitur": "prop_murid_sd",
+        "z": 0.22
+      },
+      {
+        "fitur": "rasio_cv_antarjenjang",
+        "z": 0.09
+      }
+    ],
+    "lebih_rendah_dari_rata2_kota": [
+      {
+        "fitur": "rasio_sd",
+        "z": -0.42
+      },
+      {
+        "fitur": "murid_per_guru",
+        "z": -0.41
+      },
+      {
+        "fitur": "rasio_rata2_antarjenjang",
+        "z": -0.4
+      },
+      {
+        "fitur": "mi_sekolah",
+        "z": -0.37
+      }
+    ],
+    "dasar_penamaan": []
+  },
+  {
+    "cluster_id": 1,
+    "cluster_name": "Cluster 1: rasio murid-guru relatif tinggi + rasio cenderung turun",
+    "anggota": [
+      "ASEM ROWO",
+      "BENOWO",
+      "BULAK",
+      "GUBENG",
+      "KENJERAN",
+      "KREMBANGAN",
+      "RUNGKUT",
+      "SEMAMPIR",
+      "TAMBAKSARI"
+    ],
+    "lebih_tinggi_dari_rata2_kota": [
+      {
+        "fitur": "rasio_sd",
+        "z": 1.02
+      },
+      {
+        "fitur": "murid_per_guru",
+        "z": 1.01
+      },
+      {
+        "fitur": "rasio_rata2_antarjenjang",
+        "z": 0.97
+      },
+      {
+        "fitur": "mi_sekolah",
+        "z": 0.91
+      }
+    ],
+    "lebih_rendah_dari_rata2_kota": [
+      {
+        "fitur": "rasio_trend_per_tahun",
+        "z": -0.82
+      },
+      {
+        "fitur": "prop_murid_smp",
+        "z": -0.6
+      },
+      {
+        "fitur": "prop_murid_sd",
+        "z": -0.54
+      },
+      {
+        "fitur": "rasio_cv_antarjenjang",
+        "z": -0.21
+      }
+    ],
+    "dasar_penamaan": [
+      {
+        "indikator": "murid_per_guru",
+        "z_rata2_cluster": 1.006574409659323,
+        "deskriptor": "rasio murid-guru relatif tinggi"
+      },
+      {
+        "indikator": "rasio_trend_per_tahun",
+        "z_rata2_cluster": -0.8163332167670841,
+        "deskriptor": "rasio cenderung turun"
+      }
+    ]
+  }
+]

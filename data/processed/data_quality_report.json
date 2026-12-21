@@ -1,0 +1,45 @@
+{
+  "n_baris_mentah": 1767,
+  "varian_nama_kecamatan": {
+    "3578270": [
+      "ASEM ROWO",
+      "ASEMROWO"
+    ]
+  },
+  "sel_format_ribuan_diperbaiki": {
+    "sd_murid": 31,
+    "smp_murid": 31,
+    "mi_murid": 14,
+    "mts_murid": 1
+  },
+  "periode_format_ribuan_rusak": [
+    "2022-06"
+  ],
+  "nilai_negatif_dijadikan_nan": {},
+  "n_duplikat_baris_identik": 0,
+  "n_duplikat_kunci_kecamatan_periode": 0,
+  "baris_zero_reported": [
+    {
+      "kecamatan": "ASEM ROWO",
+      "date": "2026-02-01"
+    },
+    {
+      "kecamatan": "ASEM ROWO",
+      "date": "2026-05-01"
+    }
+  ],
+  "bulan_hilang_pada_kalender": [
+    "2024-07"
+  ],
+  "n_kecamatan": 31,
+  "n_periode_kalender": 58,
+  "periode_awal": "2022-01-01",
+  "periode_akhir": "2026-10-01",
+  "n_baris_wide": 1798,
+  "n_baris_diimputasi": 33,
+  "status_baris": {
+    "observed": 1765,
+    "missing_month": 31,
+    "zero_reported": 2
+  }
+}

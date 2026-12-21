@@ -1,0 +1,58 @@
+{
+  "ringkasan": [
+    {
+      "split": "test",
+      "tingkat": "rasio",
+      "n": 664,
+      "MAE_model": 0.7444673410684466,
+      "MAE_baseline": 1.2207491424633108,
+      "RMSE_model": 1.1085641488664055,
+      "RMSE_baseline": 1.9718642109691642,
+      "R2_model": 0.9354481614610295,
+      "R2_baseline": 0.7957599223569471,
+      "sMAPE_model_pct": 6.47572258585469,
+      "sMAPE_baseline_pct": 9.70177635405946
+    },
+    {
+      "split": "test",
+      "tingkat": "delta",
+      "n": 664,
+      "MAE_model": 0.7444673410684466,
+      "MAE_baseline": 1.2207491424633108,
+      "RMSE_model": 1.1085641488664055,
+      "RMSE_baseline": 1.9718642109691642,
+      "R2_model": 0.6315682306957767,
+      "R2_baseline": -0.16570704835050876,
+      "sMAPE_model_pct": 140.3341470503164,
+      "sMAPE_baseline_pct": 198.7951807228916
+    },
+    {
+      "split": "validation",
+      "tingkat": "rasio",
+      "n": 672,
+      "MAE_model": 1.8039698488055074,
+      "MAE_baseline": 2.120791994036232,
+      "RMSE_model": 3.2130264259518855,
+      "RMSE_baseline": 3.848711653110608,
+      "R2_model": 0.44173192181241117,
+      "R2_baseline": 0.19897706648708513,
+      "sMAPE_model_pct": 11.910916772509276,
+      "sMAPE_baseline_pct": 13.553129518359984
+    },
+    {
+      "split": "validation",
+      "tingkat": "delta",
+      "n": 672,
+      "MAE_model": 1.8039698488055074,
+      "MAE_baseline": 2.120791994036232,
+      "RMSE_model": 3.2130264259518855,
+      "RMSE_baseline": 3.848711653110608,
+      "R2_model": 0.10016300844939074,
+      "R2_baseline": -0.29111818285462787,
+      "sMAPE_model_pct": 148.84572081840724,
+      "sMAPE_baseline_pct": 199.10714285714286
+    }
+  ],
+  "verdict_otomatis": "Pada data uji, MAE model (0.744) lebih rendah daripada baseline persistence (1.221); selisih relatif 39.0%. Periksa juga RMSE, R2 delta, dan kestabilan per kecamatan/jenjang sebelum menarik kesimpulan.",
+  "baseline": "persistence: prediksi rasio = rasio saat ini (delta = 0)"
+}

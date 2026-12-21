@@ -1,0 +1,44 @@
+{
+  "horizon": 6,
+  "lags": [
+    1,
+    2,
+    3,
+    6,
+    12
+  ],
+  "count_lags": [
+    1,
+    6,
+    12
+  ],
+  "roll_windows": [
+    3,
+    6
+  ],
+  "minmax_window": 6,
+  "min_valid_obs_per_series": 24,
+  "ambang_validitas_rasio": {
+    "MIN_MURID_FOR_RATIO": 30,
+    "MIN_GURU_FOR_RATIO": 1,
+    "RATIO_VALID_RANGE": [
+      1.0,
+      100.0
+    ]
+  },
+  "impute_limit_months": 3,
+  "periode_training": {
+    "train": [
+      "2022-01-01",
+      "2024-06-01"
+    ],
+    "val": [
+      "2024-12-01",
+      "2025-05-01"
+    ],
+    "test": [
+      "2025-11-01",
+      "2026-04-01"
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+cluster_id,n_kecamatan,fitur,mean,median,std,dipakai_model,kelompok,eta2_deskriptif,cluster_name
+0,21,total_sekolah,36.23809523809524,34.666666666666664,11.620800915314929,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,total_murid,11048.202821869489,10072.0,3858.889337546035,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,total_guru,567.0564373897707,511.48148148148147,187.82444033378786,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_total_sekolah,3.5717953548821306,3.5741000571420782,0.3083875236529016,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_total_murid,9.251204668108251,9.217249210497894,0.3535663255827961,True,A_skala,0.06729353993776888,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_total_guru,6.287077975793267,6.238629966649343,0.3420940246716323,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,murid_per_sekolah_total,305.52697407495845,311.4905303030303,49.35714024202865,True,B_kapasitas,0.014008163511939849,C0: mendekati rata-rata kota pada semua fitur
+0,21,guru_per_sekolah_total,15.797477772904069,15.46289139380927,2.9005122799243632,True,B_kapasitas,0.07274947562937727,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_gabungan,19.497165853660213,19.28284075892088,1.7307109558570817,True,B_kapasitas,0.3459129293205229,C0: mendekati rata-rata kota pada semua fitur
+0,21,sekolah_sd,21.185185185185187,19.88888888888889,8.258561671254562,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,murid_sd,6932.059964726632,5968.7037037037035,2883.1865933895538,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,guru_sd,335.29629629629636,294.77777777777777,132.2196425726154,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_sekolah_sd,3.0317492867119045,3.0391013083712646,0.3846605626244742,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,mps_sd,330.05799062966304,332.1470992506159,61.72362611432534,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,gps_sd,16.082757975339348,15.975671750181554,3.2890954791922646,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_sekolah_sd,0.5798343776888774,0.5859449192782525,0.1075870606135746,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_murid_sd,0.6212017819528435,0.6220040760881942,0.10271948093756327,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_guru_sd,0.5877289392845857,0.6059050937470274,0.10893220196847068,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_sd,20.746209953257573,20.343288003663897,2.059175147275614,True,D_ketimpangan,0.3245394487536828,C0: mendekati rata-rata kota pada semua fitur
+0,21,sekolah_smp,11.08289241622575,11.0,3.949560319366026,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,murid_smp,3366.544973544974,3090.1481481481483,1421.6743127242348,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,guru_smp,179.57848324514993,179.92592592592592,71.31029730365064,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_sekolah_smp,2.439630167075946,2.484906649788001,0.3323959855508691,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,mps_smp,306.05815191483555,308.65242165242165,79.37936132604246,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,gps_smp,16.26464942924966,15.309413580246915,3.3378793518892977,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_sekolah_smp,0.3064838942266652,0.3113443704841554,0.055901315737351624,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_murid_smp,0.30460240106532877,0.31263361464345796,0.07249427579945163,True,C_distribusi,0.13225297071632833,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_guru_smp,0.31547215431941245,0.31526757885754925,0.06473755804397592,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_smp,18.77987425216438,19.019194782379145,2.4754157710066695,True,D_ketimpangan,0.3343206660244539,C0: mendekati rata-rata kota pada semua fitur
+0,21,sekolah_mi,2.9047619047619047,2.0,2.7731707827820826,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,murid_mi,590.9664902998235,298.2962962962963,596.8599345478111,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,guru_mi,36.751322751322746,20.296296296296298,37.071685909053635,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_sekolah_mi,1.1384383652732954,1.0986122886681098,0.6830566408240402,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,mps_mi,208.58601364522417,190.07037037037037,135.83545792340763,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,gps_mi,13.126039636127354,12.179012345679011,7.775643905689754,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_sekolah_mi,0.08350396492328488,0.04844961240310078,0.07216636421371486,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_murid_mi,0.06078247539917767,0.03426015094686291,0.06306658288761684,True,C_distribusi,0.39077822873050394,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_guru_mi,0.07105233888717188,0.040818891584436974,0.07094919587400982,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_mi,16.253542646675232,15.470429263795394,4.312176995521081,False,D_ketimpangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,sekolah_mts,1.0652557319223985,1.0,1.1574239857719208,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,murid_mts,158.63139329805995,86.85185185185185,213.37633905394605,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,guru_mts,15.430335097001764,9.25925925925926,18.700738584881954,False,profil,,C0: mendekati rata-rata kota pada semua fitur
+0,21,log_sekolah_mts,0.5753814129684653,0.6931471805599451,0.5586855487766023,False,A_skala,,C0: mendekati rata-rata kota pada semua fitur
+0,21,mps_mts,154.99305555555557,126.17746913580247,101.23997169583092,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,gps_mts,17.073559670781894,12.89506172839506,16.625000596866336,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_sekolah_mts,0.03017776316117257,0.028853269702942906,0.03593386533789871,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_murid_mts,0.01341334158265001,0.009966133084010363,0.015386066404932602,True,C_distribusi,0.45138383222913236,C0: mendekati rata-rata kota pada semua fitur
+0,21,pct_guru_mts,0.02574656750882997,0.022503649736580936,0.03116718104732579,False,C_distribusi,,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_mts,10.906680444622308,9.682709723648156,5.384646022343263,False,D_ketimpangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,mps_madrasah,182.2788396531452,176.55246913580245,98.37122258499652,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,gps_madrasah,13.157732216343328,12.114814814814814,7.640116463530933,False,B_kapasitas,,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_madrasah,14.829065570886625,14.553378145427768,4.80140113408168,True,D_ketimpangan,0.15641671619089267,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_std_jenjang,4.158666318508035,3.6568822430337486,2.231905277496053,True,D_ketimpangan,0.05580881134381062,C0: mendekati rata-rata kota pada semua fitur
+0,21,rasio_cv_jenjang,0.24227940679611054,0.2418793819523817,0.13124696812629275,False,D_ketimpangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,hist_rasio_std,0.6331813922035354,0.5828380649106331,0.2427191931543744,False,E_perkembangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,hist_rasio_cv,0.031994932419724696,0.03061546583586707,0.00973921584228307,True,E_perkembangan,0.07175477862564124,C0: mendekati rata-rata kota pada semua fitur
+0,21,hist_rasio_slope,0.6928228843492328,0.6850805281085437,0.3219416382986302,False,E_perkembangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,hist_cv_rasio_sd,0.04668545621148409,0.04408743816994428,0.018588073939213755,False,E_perkembangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,hist_cv_rasio_smp,0.037999055745183155,0.04086660522420923,0.012888954697055853,False,E_perkembangan,,C0: mendekati rata-rata kota pada semua fitur
+0,21,growth_murid,-0.021836782803598586,-0.02368248739112876,0.014591138711116728,True,E_perkembangan,0.019292544234739688,C0: mendekati rata-rata kota pada semua fitur
+0,21,growth_guru,-0.056581264042835706,-0.05833837788879451,0.02163762238707007,True,E_perkembangan,0.13802393510423297,C0: mendekati rata-rata kota pada semua fitur
+0,21,punya_mi,0.9047619047619048,1.0,0.30079260375911915,False,F_struktur,,C0: mendekati rata-rata kota pada semua fitur
+0,21,punya_mts,0.5714285714285714,1.0,0.5070925528371101,False,F_struktur,,C0: mendekati rata-rata kota pada semua fitur
+0,21,punya_madrasah,0.9523809523809523,1.0,0.21821789023599242,False,F_struktur,,C0: mendekati rata-rata kota pada semua fitur
+0,21,n_jenjang,3.4761904761904763,4.0,0.6015852075182383,False,F_struktur,,C0: mendekati rata-rata kota pada semua fitur
+1,10,total_sekolah,45.88148148148148,40.592592592592595,21.41549963104977,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,total_murid,14524.359259259258,13359.888888888889,6701.876163915662,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,total_guru,651.5703703703704,655.8888888888889,287.8517026404414,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_total_sekolah,3.7536450445028455,3.7276038318097564,0.45941322667199064,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_total_murid,9.476766798535888,9.496480034059413,0.502978557521796,True,A_skala,0.06729353993776888,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_total_guru,6.380449257189404,6.487028036371452,0.48889274907085295,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,murid_per_sekolah_total,318.1192185328838,316.87319848568603,54.65387075565742,True,B_kapasitas,0.014008163511939849,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,guru_per_sekolah_total,14.28477014010941,14.072943469785574,1.8048347544977656,True,B_kapasitas,0.07274947562937727,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_gabungan,22.246364369133012,22.398353722619284,2.025034503330919,True,B_kapasitas,0.3459129293205229,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,sekolah_sd,21.7,20.37037037037037,9.649053692407854,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,murid_sd,7660.25925925926,7397.555555555555,3708.797644149543,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,guru_sd,323.3222222222222,339.4814814814815,149.54652690651275,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_sekolah_sd,3.0289366821439745,3.0555363488252887,0.47593876483937886,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,mps_sd,352.15065088005224,351.9783950617284,84.71004529715496,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,gps_sd,14.755739000068743,15.108833039388593,2.430700359753378,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_sekolah_sd,0.48112892066954627,0.5211826868543286,0.10077402875142773,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_murid_sd,0.5221714247875312,0.5319800773752509,0.08306508769554773,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_guru_sd,0.48988836992837825,0.5113840586250102,0.08085537121271225,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_sd,23.84390090133435,23.732917639758426,2.3684531494971814,True,D_ketimpangan,0.3245394487536828,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,sekolah_smp,10.503703703703703,10.074074074074074,5.382778343732861,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,murid_smp,3641.6037037037036,3254.259259259259,1886.3800205926548,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,guru_smp,159.15555555555557,161.4074074074074,83.77939292487102,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_sekolah_smp,2.3206465519764237,2.4043405599827876,0.5512290751678125,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,mps_smp,372.10288962187656,340.95491186373533,106.38970880017646,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,gps_smp,15.338902867285219,15.211207939966112,2.3609356392096035,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_sekolah_smp,0.22189872041370123,0.2373413462182129,0.04955573744816096,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_murid_smp,0.25162000724779354,0.24662875482591856,0.046739353915698716,True,C_distribusi,0.13225297071632833,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_guru_smp,0.23873739403330707,0.23136038679214593,0.06209679460543098,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_smp,24.270992514319456,24.089933285838477,5.6189438762334944,True,D_ketimpangan,0.3343206660244539,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,sekolah_mi,10.114814814814816,6.5,7.839660735328673,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,murid_mi,2533.9444444444443,1740.037037037037,1869.6243154732963,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,guru_mi,123.9037037037037,89.75925925925927,86.2184926293056,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_sekolah_mi,2.2451396857170005,2.0126758453675744,0.5530692673288399,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,mps_mi,263.5193383571161,251.45185185185184,81.77960838090063,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,gps_mi,13.05642736892737,12.419262065095399,3.7555033789665684,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_sekolah_mi,0.21888799691061966,0.18342151675485013,0.09986289750163879,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_murid_mi,0.17585176843679196,0.14879270053728916,0.08184602380647044,True,C_distribusi,0.39077822873050394,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_guru_mi,0.1974406308707518,0.17215212396526575,0.09404444621344761,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_mi,20.6026261005472,17.95235268828423,6.059246774312075,False,D_ketimpangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,sekolah_mts,3.5629629629629624,2.3703703703703702,2.714410279821406,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,murid_mts,688.5518518518518,688.8148148148148,392.1323521120528,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,guru_mts,45.18888888888889,38.44444444444444,23.48711782129276,False,profil,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,log_sekolah_mts,1.4027734997048322,1.2051612043909912,0.4592523317357225,False,A_skala,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,mps_mts,248.93460317460318,149.6611111111111,179.38652517686762,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,gps_mts,15.46854497354497,9.87962962962963,9.371189260871969,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_sekolah_mts,0.07808436200613282,0.08,0.03330683371331215,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_murid_mts,0.05035679952788338,0.03903701061551124,0.026879373020072074,True,C_distribusi,0.45138383222913236,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,pct_guru_mts,0.07393360516756295,0.06943635780756324,0.033661581237729825,False,C_distribusi,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_mts,15.367244528705266,15.520204966976422,4.389990441882099,False,D_ketimpangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,mps_madrasah,261.32806135650577,249.4186075725986,97.23907436899736,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,gps_madrasah,13.747776469725618,12.282621855817897,4.62710322954142,False,B_kapasitas,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_madrasah,19.093222398350218,17.205128381083156,4.632549714571562,True,D_ketimpangan,0.15641671619089267,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_std_jenjang,5.2069916749709675,5.148112379862663,1.7102476463941145,True,D_ketimpangan,0.05580881134381062,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,rasio_cv_jenjang,0.2454086754068982,0.2574691874324501,0.07018399409677178,False,D_ketimpangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,hist_rasio_std,0.5996772992874106,0.6559329122703548,0.2043233489482601,False,E_perkembangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,hist_rasio_cv,0.026638517899361114,0.02743315625596252,0.008281558313689975,True,E_perkembangan,0.07175477862564124,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,hist_rasio_slope,0.415608203550657,0.48537267851690885,0.5549554745349173,False,E_perkembangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,hist_cv_rasio_sd,0.05912967052244132,0.0583526605664045,0.0249660307272535,False,E_perkembangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,hist_cv_rasio_smp,0.04255106409950232,0.03604628465736564,0.02907190466383631,False,E_perkembangan,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,growth_murid,-0.018005405163176558,-0.021359548594112737,0.009409987324165488,True,E_perkembangan,0.019292544234739688,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,growth_guru,-0.03589484347032397,-0.039303572390458986,0.031162725669812246,True,E_perkembangan,0.13802393510423297,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,punya_mi,1.0,1.0,0.0,False,F_struktur,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,punya_mts,1.0,1.0,0.0,False,F_struktur,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,punya_madrasah,1.0,1.0,0.0,False,F_struktur,,"C1: porsi murid MTs besar, porsi murid MI besar"
+1,10,n_jenjang,4.0,4.0,0.0,False,F_struktur,,"C1: porsi murid MTs besar, porsi murid MI besar"
+SEMUA,31,total_sekolah,39.348864994026286,38.074074074074076,15.76751759998971,False,profil,,SEMUA
+SEMUA,31,total_murid,12169.543608124251,10096.148148148148,5111.796524648547,False,profil,,SEMUA
+SEMUA,31,total_guru,594.3189964157707,565.8518518518518,223.58243967758926,False,profil,,SEMUA
+SEMUA,31,log_total_sekolah,3.6304565450823616,3.6654370393136677,0.3663158843726034,False,A_skala,,SEMUA
+SEMUA,31,log_total_murid,9.32396664566555,9.21984989067458,0.4131879748078256,True,A_skala,0.06729353993776888,SEMUA
+SEMUA,31,log_total_guru,6.317197743985568,6.337400550302153,0.38947701102667054,False,A_skala,,SEMUA
+SEMUA,31,murid_per_sekolah_total,309.5889884162247,312.1349206349206,50.55693278661985,True,B_kapasitas,0.014008163511939849,SEMUA
+SEMUA,31,guru_per_sekolah_total,15.309507568776764,14.423996913580247,2.665067650415791,True,B_kapasitas,0.07274947562937727,SEMUA
+SEMUA,31,rasio_gabungan,20.38400408445789,20.072344137874342,2.221216425074666,True,B_kapasitas,0.3459129293205229,SEMUA
+SEMUA,31,sekolah_sd,21.351254480286737,19.88888888888889,8.570901052574175,False,profil,,SEMUA
+SEMUA,31,murid_sd,7166.962962962963,6070.407407407408,3128.599785222634,False,profil,,SEMUA
+SEMUA,31,guru_sd,331.43369175627237,315.18518518518516,135.63301274632093,False,profil,,SEMUA
+SEMUA,31,log_sekolah_sd,3.0308419949157983,3.0391013083712646,0.4081661397265047,False,A_skala,,SEMUA
+SEMUA,31,mps_sd,337.18465522656277,344.5978835978836,69.30238883690525,False,B_kapasitas,,SEMUA
+SEMUA,31,gps_sd,15.65468733815528,15.369281045751634,3.063042793254744,False,B_kapasitas,,SEMUA
+SEMUA,31,pct_sekolah_sd,0.5479939076826416,0.5714285714285714,0.11385627593355199,False,C_distribusi,,SEMUA
+SEMUA,31,pct_murid_sd,0.589256505447904,0.5957277553981866,0.10638902033090242,False,C_distribusi,,SEMUA
+SEMUA,31,pct_guru_sd,0.5561674652987123,0.5435467570602047,0.10969817018741042,False,C_distribusi,,SEMUA
+SEMUA,31,rasio_sd,21.745465097798476,21.826200460714116,2.5838810252070563,True,D_ketimpangan,0.3245394487536828,SEMUA
+SEMUA,31,sekolah_smp,10.896057347670254,10.148148148148149,4.378057889921328,False,profil,,SEMUA
+SEMUA,31,murid_smp,3455.2735961768217,3173.222222222222,1559.5035587827904,False,profil,,SEMUA
+SEMUA,31,guru_smp,172.99044205495818,179.92592592592592,74.76619980671987,False,profil,,SEMUA
+SEMUA,31,log_sekolah_smp,2.4012483557535202,2.4107858471672046,0.4098912946936599,False,A_skala,,SEMUA
+SEMUA,31,mps_smp,327.362906013881,320.207380174292,92.63530575361264,False,B_kapasitas,,SEMUA
+SEMUA,31,gps_smp,15.966021506035323,15.309413580246915,3.0484993818022237,False,B_kapasitas,,SEMUA
+SEMUA,31,pct_sekolah_smp,0.2791983542869994,0.2708262108262108,0.06660031955767738,False,C_distribusi,,SEMUA
+SEMUA,31,pct_murid_smp,0.2875113062854787,0.26661759920407363,0.06923043037957304,True,C_distribusi,0.13225297071632833,SEMUA
+SEMUA,31,pct_guru_smp,0.29071900584002364,0.2831420467841669,0.07266615460334166,False,C_distribusi,,SEMUA
+SEMUA,31,rasio_smp,20.55120272382731,19.75235228206781,4.512813216626713,True,D_ketimpangan,0.3343206660244539,SEMUA
+SEMUA,31,sekolah_mi,5.230585424133811,5.0,5.9416820601898745,False,profil,,SEMUA
+SEMUA,31,murid_mi,1217.7335722819594,930.925925925926,1462.395049620325,False,profil,,SEMUA
+SEMUA,31,guru_mi,64.86499402628434,56.96296296296296,69.7238589799436,False,profil,,SEMUA
+SEMUA,31,log_sekolah_mi,1.495438791222878,1.791759469228055,0.8242420299967335,False,A_skala,,SEMUA
+SEMUA,31,mps_mi,227.52853940794552,225.44958847736623,121.31496358391517,False,B_kapasitas,,SEMUA
+SEMUA,31,gps_mi,13.102035406058398,12.179012345679011,6.58802345743276,False,B_kapasitas,,SEMUA
+SEMUA,31,pct_sekolah_mi,0.1271762333062961,0.12280701754385964,0.10296862799376688,False,C_distribusi,,SEMUA
+SEMUA,31,pct_murid_mi,0.09790160218550488,0.09121846730497997,0.08747066694722634,True,C_distribusi,0.39077822873050394,SEMUA
+SEMUA,31,pct_guru_mi,0.11182275565606861,0.10276797705351656,0.09806221813933394,False,C_distribusi,,SEMUA
+SEMUA,31,rasio_mi,17.806786737343796,17.396301229860683,5.333807020221183,False,D_ketimpangan,,SEMUA
+SEMUA,31,sekolah_mts,1.8709677419354838,2.0,2.1241931891588735,False,profil,,SEMUA
+SEMUA,31,murid_mts,329.5734767025089,203.40740740740742,374.02313329605784,False,profil,,SEMUA
+SEMUA,31,guru_mts,25.029868578255673,22.51851851851852,24.466431225538855,False,profil,,SEMUA
+SEMUA,31,log_sekolah_mts,0.8422820861092288,1.0986122886681098,0.6526424950155936,False,A_skala,,SEMUA
+SEMUA,31,mps_mts,197.693759018759,134.42037037037036,146.46582915430872,False,B_kapasitas,,SEMUA
+SEMUA,31,gps_mts,16.3440075356742,12.635802469135802,13.530778124181827,False,B_kapasitas,,SEMUA
+SEMUA,31,pct_sekolah_mts,0.04563150472406298,0.03926875593542261,0.04137471863443081,False,C_distribusi,,SEMUA
+SEMUA,31,pct_murid_mts,0.02533058608111239,0.02125231169002246,0.02612959731409429,True,C_distribusi,0.45138383222913236,SEMUA
+SEMUA,31,pct_guru_mts,0.04129077320519545,0.0355499190476266,0.03888247063572358,False,C_distribusi,,SEMUA
+SEMUA,31,rasio_mts,12.934209573750923,12.191469539164304,5.349293539104158,False,D_ketimpangan,,SEMUA
+SEMUA,31,mps_madrasah,208.6285802209321,190.2165544332211,103.49388107201557,False,B_kapasitas,,SEMUA
+SEMUA,31,gps_madrasah,13.354413634137426,12.282621855817897,6.705808047243603,False,B_kapasitas,,SEMUA
+SEMUA,31,rasio_madrasah,16.29946447690855,16.571708912556502,5.096346808458024,True,D_ketimpangan,0.15641671619089267,SEMUA
+SEMUA,31,rasio_std_jenjang,4.496835788334788,4.151279884147274,2.1086906734771493,True,D_ketimpangan,0.05580881134381062,SEMUA
+SEMUA,31,rasio_cv_jenjang,0.24328884828346137,0.2423448534163676,0.11385865582350191,False,D_ketimpangan,,SEMUA
+SEMUA,31,hist_rasio_std,0.6223736202951082,0.6126545458883902,0.2281511640205577,False,E_perkembangan,,SEMUA
+SEMUA,31,hist_rasio_cv,0.030267056767994505,0.028612705293831545,0.009502041816044055,True,E_perkembangan,0.07175477862564124,SEMUA
+SEMUA,31,hist_rasio_slope,0.6033987937690469,0.5938525962201694,0.42289839847959815,False,E_perkembangan,,SEMUA
+SEMUA,31,hist_cv_rasio_sd,0.050699718892438045,0.04973517017078349,0.021267420557438462,False,E_perkembangan,,SEMUA
+SEMUA,31,hist_cv_rasio_smp,0.039467445536899,0.03852331308722707,0.01920889586041572,False,E_perkembangan,,SEMUA
+SEMUA,31,growth_murid,-0.0206008545324947,-0.021732203452581887,0.013107756987771413,True,E_perkembangan,0.019292544234739688,SEMUA
+SEMUA,31,growth_guru,-0.04990822514847707,-0.05271791650619855,0.026459176330232797,True,E_perkembangan,0.13802393510423297,SEMUA
+SEMUA,31,punya_mi,0.9354838709677419,1.0,0.2497310381147074,False,F_struktur,,SEMUA
+SEMUA,31,punya_mts,0.7096774193548387,1.0,0.4614143753790638,False,F_struktur,,SEMUA
+SEMUA,31,punya_madrasah,0.967741935483871,1.0,0.17960530202677494,False,F_struktur,,SEMUA
+SEMUA,31,n_jenjang,3.6451612903225805,4.0,0.5506594287321456,False,F_struktur,,SEMUA
