@@ -1,7 +1,0 @@
-{
-  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
-  "chunk_size": 900,
-  "chunk_overlap": 150,
-  "top_k": 4,
-  "min_score": 0.3
-}

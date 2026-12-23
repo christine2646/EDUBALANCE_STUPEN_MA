@@ -1,5 +1,5 @@
 {
-  "dibuat_pada": "2026-12-21T14:40:35",
+  "dibuat_pada": "2026-12-23T19:39:48",
   "algoritma": "XGBRegressor",
   "target": "delta_rasio = rasio(t+h) - rasio(t); prediksi_rasio = rasio(t) + prediksi_delta",
   "horizon_months": 6,
