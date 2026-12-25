@@ -1,0 +1,21 @@
+{
+  "konfigurasi_llm_non_rahasia": {
+    "provider": "ISI_openai_ATAU_anthropic",
+    "model": "ISI_NAMA_MODEL",
+    "base_url": "",
+    "temperature": "0.2",
+    "max_tokens": "1200",
+    "api_key_terisi": false
+  },
+  "provider_didukung": [
+    "anthropic",
+    "openai"
+  ],
+  "orkestrasi": {
+    "max_tool_rounds": 5,
+    "max_history_messages": 8,
+    "max_tool_chars": 7000,
+    "max_question_chars": 1500
+  },
+  "catatan": "API key dibaca dari environment/.env/st.secrets dan tidak pernah disimpan di berkas ini."
+}
