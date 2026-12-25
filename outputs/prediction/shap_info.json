@@ -1,0 +1,7 @@
+{
+  "base_value_delta": -0.53185916,
+  "n_baris_shap_global": 5000,
+  "n_baris_shap_prediksi": 112,
+  "aditivitas_ok": false,
+  "disclaimer": "Catatan: nilai SHAP menjelaskan kontribusi fitur terhadap keluaran MODEL (relatif terhadap nilai dasar model), bukan hubungan sebab-akibat di dunia nyata."
+}

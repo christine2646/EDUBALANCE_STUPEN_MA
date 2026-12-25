@@ -1,5 +1,5 @@
 {
-  "dibuat_pada": "2026-12-23T19:39:48",
+  "dibuat_pada": "2026-12-26T05:06:43",
   "algoritma": "XGBRegressor",
   "target": "delta_rasio = rasio(t+h) - rasio(t); prediksi_rasio = rasio(t) + prediksi_delta",
   "horizon_months": 6,
@@ -320,7 +320,7 @@
     "pandas": "3.1.2",
     "scikit-learn": "1.9.1",
     "xgboost": "3.4.1",
-    "shap": "tidak terpasang",
+    "shap": "0.54.1",
     "joblib": "1.6.0"
   },
   "catatan": "Baris imputasi tidak dipakai sebagai titik asal/target. Evaluasi memakai model refit latih+validasi; model produksi dilatih pada seluruh data berlabel. SHAP bukan penjelasan sebab-akibat."

@@ -1,0 +1,45 @@
+fitur_grup,mean_abs_shap,deskripsi
+delta_rasio_6,0.24668643,perubahan rasio dibanding 6 bulan sebelumnya
+bulan,0.24474058,bulan asal prediksi
+pct_murid_1,0.15431228,persentase pertumbuhan murid 1 bulan
+rasio_minus_roll_mean_6,0.10531341,selisih rasio saat ini terhadap rata-rata 6 bulan
+rasio,0.10368037,rasio murid-guru saat ini
+pct_murid_6,0.073307,persentase pertumbuhan murid 6 bulan
+delta_murid_6,0.06217937,perubahan jumlah murid dibanding 6 bulan sebelumnya
+tahun,0.056343127,tahun asal prediksi
+rasio_roll_std_6,0.034316998,variasi (simpangan baku) rasio 6 bulan terakhir
+delta_murid_1,0.02775611,perubahan jumlah murid dibanding 1 bulan sebelumnya
+guru_per_sekolah,0.025978964,guru per sekolah
+murid_lag6,0.021475475,jumlah murid 6 bulan sebelumnya
+rasio_lag1,0.011674118,rasio murid-guru 1 bulan sebelumnya
+rasio_lag6,0.0092874,rasio murid-guru 6 bulan sebelumnya
+rasio_roll_mean_6,0.009145131,rata-rata rasio 6 bulan terakhir
+rasio_lag2,0.00881649,rasio murid-guru 2 bulan sebelumnya
+rasio_roll_std_3,0.008235511,variasi (simpangan baku) rasio 3 bulan terakhir
+delta_rasio_1,0.0073139234,perubahan rasio dibanding 1 bulan sebelumnya
+guru_lag1,0.0052604126,jumlah guru 1 bulan sebelumnya
+rasio_lag3,0.004744007,rasio murid-guru 3 bulan sebelumnya
+bulan_target,0.0035236266,bulan yang diprediksi
+delta_rasio_3,0.003294884,perubahan rasio dibanding 3 bulan sebelumnya
+murid_lag12,0.002989416,jumlah murid 12 bulan sebelumnya
+rasio_roll_mean_3,0.0026748043,rata-rata rasio 3 bulan terakhir
+rasio_roll_max_6,0.0025562954,rasio tertinggi 6 bulan terakhir
+pct_guru_6,0.0025356768,persentase pertumbuhan guru 6 bulan
+kecamatan,0.0010990361,kecamatan
+guru_lag12,0.0009751287,jumlah guru 12 bulan sebelumnya
+murid,0.0008834675,jumlah murid saat ini
+rasio_lag12,0.0008803929,rasio murid-guru 12 bulan sebelumnya
+guru_lag6,0.00079188833,jumlah guru 6 bulan sebelumnya
+sekolah,0.00071093644,jumlah sekolah saat ini
+murid_per_sekolah,0.00046329564,murid per sekolah
+pct_guru_1,0.00042183656,persentase pertumbuhan guru 1 bulan
+murid_lag1,0.0003979228,jumlah murid 1 bulan sebelumnya
+jenjang,0.00031726042,jenjang
+guru,0.0003170891,jumlah guru saat ini
+delta_sekolah_1,0.0,perubahan jumlah sekolah 1 bulan
+delta_guru_1,0.0,perubahan jumlah guru dibanding 1 bulan sebelumnya
+delta_guru_6,0.0,perubahan jumlah guru dibanding 6 bulan sebelumnya
+kuartal,0.0,kuartal asal prediksi
+rasio_roll_min_6,0.0,rasio terendah 6 bulan terakhir
+selisih_murid_guru,0.0,selisih jumlah murid dan guru
+semester_akademik,0.0,semester akademik asal prediksi

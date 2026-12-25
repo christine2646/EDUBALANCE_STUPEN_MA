@@ -1,5 +1,5 @@
 {
-  "dibuat_pada": "2026-12-23T19:35:33",
+  "dibuat_pada": "2026-12-26T05:05:12",
   "algoritma": "KMeans",
   "n_clusters": 2,
   "k_dipilih_otomatis": 2,
@@ -118,7 +118,7 @@
     "pandas": "3.1.2",
     "scikit-learn": "1.9.1",
     "xgboost": "3.4.1",
-    "shap": "tidak terpasang",
+    "shap": "0.54.1",
     "joblib": "1.6.0"
   },
   "catatan": "Fitur 'kondisi saat ini' adalah rata-rata window_months bulan terakhir (<= as_of). Rasio dihitung ulang dari murid/guru."

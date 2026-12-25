@@ -1,0 +1,78 @@
+feature,mean_abs_shap,deskripsi,peringkat
+delta_rasio_6,0.24668689,perubahan rasio dibanding 6 bulan sebelumnya,1
+bulan,0.24474047,bulan asal prediksi,2
+pct_murid_1,0.15431014,persentase pertumbuhan murid 1 bulan,3
+rasio_minus_roll_mean_6,0.10531427,selisih rasio saat ini terhadap rata-rata 6 bulan,4
+rasio,0.10368032,rasio murid-guru saat ini,5
+pct_murid_6,0.07330701,persentase pertumbuhan murid 6 bulan,6
+delta_murid_6,0.06217981,perubahan jumlah murid dibanding 6 bulan sebelumnya,7
+tahun,0.056343526,tahun asal prediksi,8
+rasio_roll_std_6,0.034316853,variasi (simpangan baku) rasio 6 bulan terakhir,9
+delta_murid_1,0.027756628,perubahan jumlah murid dibanding 1 bulan sebelumnya,10
+guru_per_sekolah,0.025979092,guru per sekolah,11
+murid_lag6,0.02147576,jumlah murid 6 bulan sebelumnya,12
+rasio_lag1,0.011674153,rasio murid-guru 1 bulan sebelumnya,13
+rasio_lag6,0.00928741,rasio murid-guru 6 bulan sebelumnya,14
+rasio_roll_mean_6,0.009145175,rata-rata rasio 6 bulan terakhir,15
+rasio_lag2,0.008816429,rasio murid-guru 2 bulan sebelumnya,16
+rasio_roll_std_3,0.008235446,variasi (simpangan baku) rasio 3 bulan terakhir,17
+delta_rasio_1,0.007313626,perubahan rasio dibanding 1 bulan sebelumnya,18
+guru_lag1,0.0052603525,jumlah guru 1 bulan sebelumnya,19
+rasio_lag3,0.004743981,rasio murid-guru 3 bulan sebelumnya,20
+bulan_target,0.0035236457,bulan yang diprediksi,21
+delta_rasio_3,0.0032947678,perubahan rasio dibanding 3 bulan sebelumnya,22
+murid_lag12,0.0029895194,jumlah murid 12 bulan sebelumnya,23
+rasio_roll_mean_3,0.0026747151,rata-rata rasio 3 bulan terakhir,24
+rasio_roll_max_6,0.0025562975,rasio tertinggi 6 bulan terakhir,25
+pct_guru_6,0.0025356577,persentase pertumbuhan guru 6 bulan,26
+guru_lag12,0.00097512436,jumlah guru 12 bulan sebelumnya,27
+murid,0.0008834681,jumlah murid saat ini,28
+rasio_lag12,0.0008804309,rasio murid-guru 12 bulan sebelumnya,29
+guru_lag6,0.0007918917,jumlah guru 6 bulan sebelumnya,30
+sekolah,0.0007109623,jumlah sekolah saat ini,31
+kecamatan__KREMBANGAN,0.0006977071,kecamatan = KREMBANGAN,32
+murid_per_sekolah,0.00046329704,murid per sekolah,33
+pct_guru_1,0.00042181945,persentase pertumbuhan guru 1 bulan,34
+kecamatan__BENOWO,0.00040287856,kecamatan = BENOWO,35
+murid_lag1,0.00039791662,jumlah murid 1 bulan sebelumnya,36
+kecamatan__PABEAN_CANTIAN,0.00035160672,kecamatan = PABEAN CANTIAN,37
+jenjang__mi,0.0003172674,jenjang = MI,38
+guru,0.00031709202,jumlah guru saat ini,39
+kecamatan__GUNUNG_ANYAR,0.0001761321,kecamatan = GUNUNG ANYAR,40
+selisih_murid_guru,0.0,selisih jumlah murid dan guru,41
+delta_guru_6,0.0,perubahan jumlah guru dibanding 6 bulan sebelumnya,42
+delta_guru_1,0.0,perubahan jumlah guru dibanding 1 bulan sebelumnya,43
+rasio_roll_min_6,0.0,rasio terendah 6 bulan terakhir,44
+delta_sekolah_1,0.0,perubahan jumlah sekolah 1 bulan,45
+jenjang__sd,0.0,jenjang = SD,46
+jenjang__mts,0.0,jenjang = MTs,47
+kuartal,0.0,kuartal asal prediksi,48
+semester_akademik,0.0,semester akademik asal prediksi,49
+kecamatan__BULAK,0.0,kecamatan = BULAK,50
+kecamatan__DUKUH_PAKIS,0.0,kecamatan = DUKUH PAKIS,51
+kecamatan__ASEM_ROWO,0.0,kecamatan = ASEM ROWO,52
+jenjang__smp,0.0,jenjang = SMP,53
+kecamatan__GENTENG,0.0,kecamatan = GENTENG,54
+kecamatan__GAYUNGAN,0.0,kecamatan = GAYUNGAN,55
+kecamatan__JAMBANGAN,0.0,kecamatan = JAMBANGAN,56
+kecamatan__GUBENG,0.0,kecamatan = GUBENG,57
+kecamatan__KARANG_PILANG,0.0,kecamatan = KARANG PILANG,58
+kecamatan__KENJERAN,0.0,kecamatan = KENJERAN,59
+kecamatan__LAKARSANTRI,0.0,kecamatan = LAKARSANTRI,60
+kecamatan__BUBUTAN,0.0,kecamatan = BUBUTAN,61
+kecamatan__MULYOREJO,0.0,kecamatan = MULYOREJO,62
+kecamatan__PAKAL,0.0,kecamatan = PAKAL,63
+kecamatan__RUNGKUT,0.0,kecamatan = RUNGKUT,64
+kecamatan__SAMBIKEREP,0.0,kecamatan = SAMBIKEREP,65
+kecamatan__SAWAHAN,0.0,kecamatan = SAWAHAN,66
+kecamatan__SEMAMPIR,0.0,kecamatan = SEMAMPIR,67
+kecamatan__SIMOKERTO,0.0,kecamatan = SIMOKERTO,68
+kecamatan__SUKOLILO,0.0,kecamatan = SUKOLILO,69
+kecamatan__SUKOMANUNGGAL,0.0,kecamatan = SUKOMANUNGGAL,70
+kecamatan__TAMBAKSARI,0.0,kecamatan = TAMBAKSARI,71
+kecamatan__TANDES,0.0,kecamatan = TANDES,72
+kecamatan__TEGALSARI,0.0,kecamatan = TEGALSARI,73
+kecamatan__TENGGILIS_MEJOYO,0.0,kecamatan = TENGGILIS MEJOYO,74
+kecamatan__WIYUNG,0.0,kecamatan = WIYUNG,75
+kecamatan__WONOCOLO,0.0,kecamatan = WONOCOLO,76
+kecamatan__WONOKROMO,0.0,kecamatan = WONOKROMO,77
