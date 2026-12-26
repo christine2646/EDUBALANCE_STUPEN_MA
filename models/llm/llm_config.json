@@ -1,8 +1,8 @@
 {
   "konfigurasi_llm_non_rahasia": {
     "provider": "openai",
-    "model": "qwen2.5:7b",
-    "base_url": "http://localhost:11434/v1",
+    "model": "gemini-3.5-flash-lite",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
     "temperature": "0.2",
     "max_tokens": "1200",
     "api_key_terisi": true

@@ -122,8 +122,7 @@ class OpenAICompatibleProvider(LLMProvider):
         kwargs = {"model": self.model, "messages": self._convert(system, messages), "temperature": self.temperature,
                   self.max_tokens_param: self.max_tokens}
         if tools:
-            kwargs["tools"] = [{"type": "function", "function": {"name": t["name"], "description": t["description"],
-                                                                 "parameters": t["parameters"]}} for t in tools]
+            kwargs["tools"] = [_tool_spec(t) for t in tools]
         resp = self.client.chat.completions.create(**kwargs)
         msg = resp.choices[0].message
         calls = []
@@ -188,6 +187,15 @@ class AnthropicProvider(LLMProvider):
                 calls.append(ToolCall(b.id, b.name, dict(b.input)))
         usage = {"input_tokens": resp.usage.input_tokens, "output_tokens": resp.usage.output_tokens}
         return LLMResponse("".join(text), calls, resp.stop_reason, usage)
+
+
+def _tool_spec(t: Dict) -> Dict:
+    """Format tool OpenAI-compatible. Parameter objek tanpa properti dihilangkan (ditolak Gemini dengan 400)."""
+    fn = {"name": t["name"], "description": t["description"]}
+    params = t.get("parameters") or {}
+    if params.get("properties"):
+        fn["parameters"] = params
+    return {"type": "function", "function": fn}
 
 
 PROVIDERS = {"openai": OpenAICompatibleProvider, "anthropic": AnthropicProvider}
