@@ -1,11 +1,11 @@
 {
   "konfigurasi_llm_non_rahasia": {
-    "provider": "ISI_openai_ATAU_anthropic",
-    "model": "ISI_NAMA_MODEL",
-    "base_url": "",
+    "provider": "openai",
+    "model": "qwen2.5:7b",
+    "base_url": "http://localhost:11434/v1",
     "temperature": "0.2",
     "max_tokens": "1200",
-    "api_key_terisi": false
+    "api_key_terisi": true
   },
   "provider_didukung": [
     "anthropic",
